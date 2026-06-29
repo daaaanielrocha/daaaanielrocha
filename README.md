@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Daniel de Amorim Rocha! 
 
-<!--
-**daaaanielrocha/daaaanielrocha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Master's student in Data Science and Advanced Analytics at NOVA IMS, passionate about transforming complex data into actionable business and valuable insights.
 
-Here are some ideas to get you started:
+## Tech Stack
+- **Languages:** Python (Pandas, NumPy, Scikit-Learn), R, SQL, SAS
+- **Data Visualization:** Power BI
+- **Methodologies:** Agile, ETL Design, Machine Learning, Predictive Modeling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- 
+
+##  Connect with me
+- **LinkedIn:** www.linkedin.com/in/danielamorimrocha
+- **Email:** danielamorimrocha@gmail.com
